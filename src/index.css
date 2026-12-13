@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/*
+  Night mode. The light design is untouched; adding the "dark" class to <html> (done by the
+  theme toggle in the navbar) remaps the colours the pages already use, so no page needs editing.
+*/
+:root.dark {
+  color-scheme: dark;
+  --nf-page: #14111f;
+  --nf-surface: #1e1a2e;
+  --nf-raised: #2a2540;
+}
+:root.dark body { background-color: var(--nf-page); color: #e5e7eb; }
+
+/* surfaces */
+:root.dark .bg-white { background-color: var(--nf-surface); }
+:root.dark .bg-gray-50 { background-color: var(--nf-page); }
+:root.dark .bg-gray-100 { background-color: var(--nf-raised); }
+:root.dark .hover\:bg-gray-50:hover { background-color: var(--nf-raised); }
+:root.dark .bg-purple-50 { background-color: #2b2346; }
+:root.dark .hover\:bg-purple-50:hover { background-color: #2b2346; }
+:root.dark .bg-purple-100 { background-color: #3a2d66; }
+:root.dark .hover\:bg-purple-100:hover { background-color: #3a2d66; }
+:root.dark .bg-purple-200 { background-color: #4c3a8a; }
+:root.dark .bg-red-50 { background-color: rgba(239, 68, 68, 0.16); }
+:root.dark .hover\:bg-red-50:hover { background-color: rgba(239, 68, 68, 0.16); }
+:root.dark .bg-red-100 { background-color: rgba(239, 68, 68, 0.24); }
+:root.dark .bg-green-50 { background-color: rgba(34, 197, 94, 0.16); }
+:root.dark .bg-amber-50 { background-color: rgba(245, 158, 11, 0.16); }
+
+/* gradients (home hero) */
+:root.dark .from-purple-50 { --tw-gradient-from: #1b1533; }
+:root.dark .via-white { --tw-gradient-via: var(--nf-page); }
+:root.dark .to-violet-100 { --tw-gradient-to: #261b4d; }
+
+/* text */
+:root.dark .text-gray-900,
+:root.dark .text-gray-800 { color: #f3f4f6; }
+:root.dark .text-gray-700 { color: #d1d5db; }
+:root.dark .text-gray-600 { color: #c3c8d2; }
+:root.dark .text-gray-500 { color: #a1a8b5; }
+:root.dark .text-gray-400 { color: #8b93a3; }
+:root.dark .text-purple-800,
+:root.dark .text-purple-700,
+:root.dark .text-purple-600 { color: #c4b5fd; }
+:root.dark .hover\:text-purple-700:hover { color: #ddd6fe; }
+:root.dark .text-red-700,
+:root.dark .text-red-600 { color: #fca5a5; }
+:root.dark .text-green-700 { color: #86efac; }
+:root.dark .text-amber-800,
+:root.dark .text-amber-700 { color: #fcd34d; }
+
+/* borders and dividers */
+:root.dark .border-gray-100 { border-color: #302a49; }
+:root.dark .border-gray-200 { border-color: #3a3457; }
+:root.dark .border-gray-300 { border-color: #4b4468; }
+:root.dark .border-purple-100 { border-color: #3a3060; }
+:root.dark .border-purple-200 { border-color: #4a3d78; }
+:root.dark .border-red-200 { border-color: rgba(239, 68, 68, 0.4); }
+:root.dark .divide-gray-100 > :not(:last-child) { border-color: #302a49; }
+:root.dark .focus\:ring-purple-100:focus { --tw-ring-color: #3a2d66; }
+
+/* things that must stay light even in night mode (buttons sitting on the purple navbar) */
+:root.dark .nf-keep-light { background-color: #ffffff; color: #5b21b6; }
+:root.dark .nf-keep-light:hover { background-color: #f5f3ff; }
+:root.dark input::placeholder, :root.dark textarea::placeholder { color: #7d8496; }
